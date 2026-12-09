@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umut Tur Transfer — 2017'den Bugüne Güvenli, Konforlu ve Kaliteli Yolculuk</title>
+  <meta name="description" content="Umut Tur Transfer olarak 2017'den bu yana bireysel transfer, kurumsal taşımacılık, havalimanı transferi ve grup taşımacılığı alanlarında güvenli ve konforlu ulaşım sunuyoruz." />
+  <meta property="og:title" content="Umut Tur Transfer — Güvenli ve Konforlu Ulaşım" />
+  <meta property="og:description" content="2017'den bugüne minibüs, VIP ve otobüs filomuzla güvenli, konforlu ve zamanında ulaşım çözümleri." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- Üst Menü -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-teal-700 text-white font-bold flex items-center justify-center shadow-sm tracking-tight">
+          UT
+        </div>
+        <div>
+          <span class="font-bold text-sm sm:text-base tracking-tight block leading-none text-slate-900">
+            Umut Tur Transfer
+          </span>
+          <span id="brand-sub" class="text-xs text-slate-500 block mt-0.5"></span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600" aria-label="Main navigation">
+        <a id="nav-home" href="#about-section" class="hover:text-teal-700 transition"></a>
+        <a id="nav-fleet" href="#fleet-section" class="hover:text-teal-700 transition"></a>
+        <a id="nav-contact" href="#" target="_blank" rel="noopener noreferrer"
+           class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition"></a>
+      </nav>
+
+      <!-- Dil Seçici (TR / EN / RU) -->
+      <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 shrink-0" role="group" aria-label="Language selector">
+        <button data-lang="tr" class="lang-btn px-3 py-1 rounded-lg text-xs font-semibold transition">TR</button>
+        <button data-lang="en" class="lang-btn px-3 py-1 rounded-lg text-xs font-semibold transition">EN</button>
+        <button data-lang="ru" class="lang-btn px-3 py-1 rounded-lg text-xs font-semibold transition">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Alanı -->
+  <section id="top" class="bg-gradient-to-br from-slate-900 via-teal-950 to-teal-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <span id="hero-badge" class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wide bg-teal-500/20 text-teal-200 border border-teal-400/30 mb-5"></span>
+      <h1 id="hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight max-w-3xl leading-tight"></h1>
+      <p id="hero-desc" class="mt-5 text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed"></p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a id="hero-primary-cta" href="#fleet-section"
+           class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3.5 rounded-xl transition shadow-lg shadow-emerald-950/30"></a>
+        <a id="hero-secondary-cta" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/20 transition"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hakkımızda / Kurumsal Tanıtım -->
+  <section id="about-section" class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-10">
+    <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm">
+      <h2 id="about-heading" class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900"></h2>
+      <div class="mt-5 space-y-4 text-slate-600 text-base leading-relaxed max-w-4xl">
+        <p id="about-p1"></p>
+        <p id="about-p2"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hizmet Alanları -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <div class="mb-8">
+      <h2 id="services-heading" class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900"></h2>
+      <p id="services-sub" class="mt-2 text-sm sm:text-base text-slate-600"></p>
+    </div>
+    <div id="services-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Araç Filosu -->
+  <section id="fleet-section" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="mb-8">
+      <h2 id="fleet-heading" class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900"></h2>
+      <p id="fleet-sub" class="mt-2 text-sm sm:text-base text-slate-600"></p>
+    </div>
+    <div id="fleet-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Hizmet Anlayışı ve Güven Mesajı -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+    <div class="bg-teal-950 text-white rounded-2xl p-7 sm:p-10 shadow-sm">
+      <h2 id="promise-heading" class="text-2xl sm:text-3xl font-bold tracking-tight"></h2>
+      <div class="mt-4 space-y-4 text-slate-200 text-base leading-relaxed max-w-4xl">
+        <p id="promise-p1"></p>
+        <p id="promise-p2"></p>
+        <p id="promise-closing" class="font-medium text-white"></p>
+      </div>
+      <div class="mt-6 pt-6 border-t border-white/15">
+        <p id="tagline" class="text-base sm:text-lg font-semibold text-emerald-300"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alt Bilgi -->
+  <footer class="border-t border-slate-200 bg-white py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-sm text-slate-500">
+      <p id="footer-text"></p>
+    </div>
+  </footer>
+
+  <!-- Sabit WhatsApp Butonu -->
+  <a id="floating-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-5 right-5 z-40 flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-4 py-3 rounded-full shadow-xl transition">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zm-8.47 18.4h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.32c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.91 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm">WhatsApp</span>
+  </a>
+
+  <script src="araclar.js"></script>
+  <script>
+    let currentLang = "tr";
+
+    function getWhatsAppLink(customText) {
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(customText)}`;
+    }
+
+    function updateLanguageButtons() {
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const active = btn.dataset.lang === currentLang;
+        btn.className = active
+          ? "lang-btn px-3 py-1 rounded-lg text-xs font-semibold transition bg-teal-700 text-white shadow-sm"
+          : "lang-btn px-3 py-1 rounded-lg text-xs font-semibold transition text-slate-600 hover:text-slate-900";
+      });
+    }
+
+    function renderPage() {
+      const t = SITE_TEXT[currentLang];
+      document.documentElement.lang = currentLang;
+
+      document.getElementById("brand-sub").textContent = t.brandSub;
+      document.getElementById("nav-home").textContent = t.navHome;
+      document.getElementById("nav-fleet").textContent = t.navFleet;
+      document.getElementById("nav-contact").textContent = t.navContact;
+
+      document.getElementById("hero-badge").textContent = t.heroBadge;
+      document.getElementById("hero-title").textContent = t.heroTitle;
+      document.getElementById("hero-desc").textContent = t.heroDesc;
+      document.getElementById("hero-primary-cta").textContent = t.heroPrimaryCta;
+      document.getElementById("hero-secondary-cta").textContent = t.heroSecondaryCta;
+
+      document.getElementById("about-heading").textContent = t.aboutHeading;
+      document.getElementById("about-p1").textContent = t.aboutP1;
+      document.getElementById("about-p2").textContent = t.aboutP2;
+
+      document.getElementById("services-heading").textContent = t.servicesHeading;
+      document.getElementById("services-sub").textContent = t.servicesSub;
+
+      document.getElementById("fleet-heading").textContent = t.fleetHeading;
+      document.getElementById("fleet-sub").textContent = t.fleetSub;
+
+      document.getElementById("promise-heading").textContent = t.promiseHeading;
+      document.getElementById("promise-p1").textContent = t.promiseP1;
+      document.getElementById("promise-p2").textContent = t.promiseP2;
+      document.getElementById("promise-closing").textContent = t.promiseClosing;
+      document.getElementById("tagline").textContent = t.tagline;
+      document.getElementById("footer-text").textContent = t.footerText;
+
+      const generalWaUrl = getWhatsAppLink(t.waGeneral);
+      document.getElementById("nav-contact").href = generalWaUrl;
+      document.getElementById("hero-secondary-cta").href = generalWaUrl;
+      document.getElementById("floating-wa").href = generalWaUrl;
+
+      const servicesGrid = document.getElementById("services-grid");
+      servicesGrid.innerHTML = "";
+      t.services.forEach((srv) => {
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-2xl border border-slate-200 p-6 shadow-sm";
+        card.innerHTML = `
+          <h3 class="text-lg font-bold text-slate-900">${srv.title}</h3>
+          <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">${srv.desc}</p>
+        `;
+        servicesGrid.appendChild(card);
+      });
+
+      const fleetGrid = document.getElementById("fleet-grid");
+      fleetGrid.innerHTML = "";
+      FLEET.forEach((vehicle) => {
+        const item = vehicle[currentLang];
+        const waMsg = `${t.waVehiclePrefix}\n• ${item.title}\n• ${t.capacityLabel}: ${vehicle.capacity[currentLang]}`;
+        const waUrl = getWhatsAppLink(waMsg);
+
+        const card = document.createElement("article");
+        card.className =
+          "bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between";
+
+        card.innerHTML = `
+          <div>
+            <div class="aspect-[16/10] w-full bg-slate-100 overflow-hidden">
+              <img src="${vehicle.image}" alt="${item.title}" class="w-full h-full object-cover" />
+            </div>
+
+            <div class="p-6">
+              <span class="inline-block px-2.5 py-1 rounded-md text-xs font-semibold bg-teal-50 text-teal-800 border border-teal-200/80">
+                ${item.badge}
+              </span>
+              <h3 class="mt-3 text-xl font-bold text-slate-900">${item.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+
+              <div class="mt-4 pt-4 border-t border-slate-100 space-y-2 text-sm">
+                <div>
+                  <span class="text-slate-500 block text-xs">${t.capacityLabel}</span>
+                  <span class="font-medium text-slate-800">${vehicle.capacity[currentLang]}</span>
+                </div>
+                <div>
+                  <span class="text-slate-500 block text-xs">${t.usageLabel}</span>
+                  <span class="font-medium text-slate-800">${vehicle.usage[currentLang]}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm py-3 px-4 rounded-xl transition">
+              ${t.waButton}
+            </a>
+          </div>
+        `;
+
+        fleetGrid.appendChild(card);
+      });
+
+      updateLanguageButtons();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentLang = btn.dataset.lang;
+        renderPage();
+      });
+    });
+
+    renderPage();
+  </script>
+</body>
+</html>
